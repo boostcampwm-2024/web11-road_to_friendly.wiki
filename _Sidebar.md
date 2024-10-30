@@ -11,5 +11,6 @@
         </summary>
         <ul>
             <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day1_241029_오전">Day1_241029</a></li>
+            <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day1_241030_오전">Day1_241030_오전</a></li>
         </ul>
     </details>
