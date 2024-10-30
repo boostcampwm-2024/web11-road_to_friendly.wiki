@@ -7,9 +7,9 @@
 <h1>데일리 스크럼</h1>
     <details>
         <summary>
-            🤖 토글~
+            1주차 데일리 스크럼
         </summary>
         <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">토글 tmp</a></li>
+            <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day1_241029_오전">Day1_241029</a></li>
         </ul>
     </details>
