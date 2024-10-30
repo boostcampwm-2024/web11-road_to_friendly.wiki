@@ -1,11 +1,6 @@
-<h1> 🦷 Test1 </h1>
+<h1> 결의 </h1>
     <ul>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🦗 테스트1</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🍺 테스트2</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🪖 테스트3</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🐜 테스트4</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌚 테스트5</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌊 테스트6</a> </li>
+        <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/%ED%8C%80-%EB%AA%A9%ED%91%9C">팀 목표</a> </li>
     </ul>
 
 <h1> 🤡 Test2 </h1>
