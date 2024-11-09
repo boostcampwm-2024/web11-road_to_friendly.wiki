@@ -15,7 +15,9 @@
             <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day2_241030_오후">Day2_241030_오후</a></li>
             <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day3_241031_오전">Day3_241031_오전</a></li>
             <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day3_241031_오후">Day3_241031_오후</a></li>
-        </ul>        <summary>
+        </ul>
+    </details>
+    <details>
         <summary>
             2주차 데일리 스크럼
         </summary>
@@ -23,7 +25,6 @@
 
         </ul>
     </details>
-
 <h1>팀 회고</h1>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">1주차 팀 회고</a> </li>
