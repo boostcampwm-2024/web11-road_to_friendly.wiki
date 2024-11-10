@@ -1,7 +1,7 @@
-## Git Flow
+## 🔀 Git Flow
 ![Git flow](https://github.com/user-attachments/assets/f7fd0943-bf57-493a-ab7b-02fcaba35514)
 
-### 브랜치 목록
+### 🌿 브랜치 목록
 ```
 - develop
 - feat/개발-내용
@@ -10,7 +10,7 @@
 ```
 
 
-## Git convention
+## 🏷️ Git convention
 
 
 ### 📍 커밋 메시지 구조
