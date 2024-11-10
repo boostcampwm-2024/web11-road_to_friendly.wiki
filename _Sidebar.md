@@ -13,7 +13,7 @@
 
 <h2> ⏰ 데일리 스크럼</h2>
     <ul>
-        <li> ✨ <a href="">데일리 스크럼 모아보기</a> </li>
+        <li> ✨ <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0">데일리 스크럼 모아보기</a> </li>
     </ul>
     <details>
         <summary>
