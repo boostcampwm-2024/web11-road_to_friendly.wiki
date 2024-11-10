@@ -1,4 +1,4 @@
-<h1> 🌱 친해지길 </h1>
+<h1> <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki">🌱 친해지길</a> </h1>
 <h2> 💬 팀 소개 </h2>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/%ED%8C%80-%EB%AA%A9%ED%91%9C">팀 목표</a> </li>
