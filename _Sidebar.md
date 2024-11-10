@@ -15,26 +15,6 @@
     <ul>
         <li> ✨ <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0">데일리 스크럼 모아보기</a> </li>
     </ul>
-    <details>
-        <summary>
-            1주차 데일리 스크럼
-        </summary>
-        <ul>
-            <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day1_241029">Day1_241029</a></li>
-            <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day2_241030_오전">Day2_241030_오전</a></li>
-            <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day2_241030_오후">Day2_241030_오후</a></li>
-            <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day3_241031_오전">Day3_241031_오전</a></li>
-            <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Day3_241031_오후">Day3_241031_오후</a></li>
-        </ul>
-    </details>
-    <details>
-        <summary>
-            2주차 데일리 스크럼
-        </summary>
-        <ul>
-           [2024-11-10] 현재 작업 중입니다!
-        </ul>
-    </details>
 <h2> 📊 팀 회고</h2>
     <ul>
         <li> 📌 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">1주차 팀 회고</a> </li>
