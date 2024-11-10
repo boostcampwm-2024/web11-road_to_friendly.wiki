@@ -7,6 +7,8 @@
 <h2> 📢 프로젝트 규칙 </h2>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a> </li>
+        <li><a href="">Git 컨벤션</a> </li>
+        <li><a href="">코딩 컨벤션</a> </li>
     </ul>
 
 <h2> ⏰ 데일리 스크럼</h2>
