@@ -1,8 +1,8 @@
-<h2> 팀 소개 </h2>
+<h2>팀 소개</h2>
     <ul style="list-style-type: none;">
         <li> 💬 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/%ED%8C%80-%EB%AA%A9%ED%91%9C">팀 목표</a> </li>
     </ul>
-<h2> 📢 프로젝트 규칙 </h2>
+<h2>프로젝트 규칙 </h2>
     <ul>
         <li> 🗒️ <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a> </li>
         <li> 🗒️ <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98">Git 컨벤션</a> </li>
