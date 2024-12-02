@@ -28,4 +28,12 @@
         <li> 💬 <a href="https://lime-mall-d34.notion.site/ae1285734a63400289bb1d16e28385bf?pvs=4">스프린트 회의록</a> </li>
     </ul>
 
+
+<h2>멘토링 일지</h2>
+    <ul>
+        <li> 🗣️ <a href="https://lime-mall-d34.notion.site/Week-1-20a62dd09d564315ba12aa52bcbc120a?pvs=4">1주차 팀 멘토링</a> </li>
+        <li> 🗣️ <a href="https://lime-mall-d34.notion.site/Week-3-deaaa2627a154c2aa0b95aa5b769df2d?pvs=4">3주차 팀 멘토링</a> </li>
+        <li> 🗣️ <a href="https://lime-mall-d34.notion.site/Week-5-49c456a3149749f1a610950fb3fe7e37?pvs=4">5주차 팀 멘토링</a> </li>
+    </ul>
+
 <br>
