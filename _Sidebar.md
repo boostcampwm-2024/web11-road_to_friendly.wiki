@@ -27,3 +27,5 @@
         <li> 💬 <a href="https://lime-mall-d34.notion.site/aaf762d96a804c4e8ecb3235a0777ac9?pvs=4">기획 및 개발 회의록</a> </li>
         <li> 💬 <a href="https://lime-mall-d34.notion.site/ae1285734a63400289bb1d16e28385bf?pvs=4">스프린트 회의록</a> </li>
     </ul>
+
+<br>
