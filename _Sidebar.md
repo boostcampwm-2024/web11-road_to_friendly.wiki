@@ -13,14 +13,6 @@
     <ul>
         <li> 📆 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%AA%A8%EC%95%84%EB%B3%B4%EA%B8%B0">데일리 스크럼 모아보기</a> </li>
     </ul>
-<h2>팀 회고</h2>
-    <ul>
-        <li> ❤️ <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">1주차 팀 회고</a> </li>
-        <li> 🧡 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">2주차 팀 회고</a> </li>
-        <li> 💛 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">3주차 팀 회고</a> </li>
-        <li> 💚 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">4주차 팀 회고</a> </li>
-        <li> 💜 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/5%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">5주차 팀 회고</a> </li>
-    </ul>
 
 <h2>개발 위키</h2>
     <ul>
@@ -48,6 +40,14 @@
         <li> 💬 <a href="https://lime-mall-d34.notion.site/ae1285734a63400289bb1d16e28385bf?pvs=4">스프린트 회의록</a> </li>
     </ul>
 
+<h2>팀 회고</h2>
+    <ul>
+        <li> ❤️ <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">1주차 팀 회고</a> </li>
+        <li> 🧡 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">2주차 팀 회고</a> </li>
+        <li> 💛 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">3주차 팀 회고</a> </li>
+        <li> 💚 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">4주차 팀 회고</a> </li>
+        <li> 💜 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/5%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">5주차 팀 회고</a> </li>
+    </ul>
 
 <h2>멘토링 일지</h2>
     <ul>
