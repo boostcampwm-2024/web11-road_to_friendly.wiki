@@ -32,6 +32,7 @@
         <li> ✨ <a href="https://lime-mall-d34.notion.site/862374958a674084a6c5ef74c80ef0af?pvs=4">리액트에서 에러 상위에서 처리하기</a> </li>
         <li> ✨ <a href="https://lime-mall-d34.notion.site/4f6c1ed8d1d04938808add6f0009a2de?pvs=4">사용자 배치 로직 구현하기</a> </li>
         <li> ✨ <a href="https://lime-mall-d34.notion.site/c987e9af0b414550a2bccf6820fbc450?pvs=4">소켓 이벤트알림의 타이밍 제어</a> </li>
+        <li> ✨ <a href="https://lime-mall-d34.notion.site/FE-cc705396b35a49189bb5a56bd6459c85?pvs=4">FE 코드 리팩토링 및 최적화, 성능 개선 과정</a> </li>
     </ul>
 
 <h2>회의록</h2>
