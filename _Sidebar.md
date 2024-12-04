@@ -22,20 +22,6 @@
         <li> 💜 <a href="https://github.com/boostcampwm-2024/web11-road_to_friendly/wiki/5%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">5주차 팀 회고</a> </li>
     </ul>
 
-<h2>회의록</h2>
-    <ul>
-        <li> 💬 <a href="https://lime-mall-d34.notion.site/aaf762d96a804c4e8ecb3235a0777ac9?pvs=4">기획 및 개발 회의록</a> </li>
-        <li> 💬 <a href="https://lime-mall-d34.notion.site/ae1285734a63400289bb1d16e28385bf?pvs=4">스프린트 회의록</a> </li>
-    </ul>
-
-
-<h2>멘토링 일지</h2>
-    <ul>
-        <li> 🗣️ <a href="https://lime-mall-d34.notion.site/Week-1-20a62dd09d564315ba12aa52bcbc120a?pvs=4">1주차 팀 멘토링</a> </li>
-        <li> 🗣️ <a href="https://lime-mall-d34.notion.site/Week-3-deaaa2627a154c2aa0b95aa5b769df2d?pvs=4">3주차 팀 멘토링</a> </li>
-        <li> 🗣️ <a href="https://lime-mall-d34.notion.site/Week-5-49c456a3149749f1a610950fb3fe7e37?pvs=4">5주차 팀 멘토링</a> </li>
-    </ul>
-
 <h2>개발 위키</h2>
     <ul>
         <li> ✨ <a href="https://lime-mall-d34.notion.site/ESLint-1008bdb47eae4967b946db5af529087e?pvs=4">ESLint 학습</a> </li>
@@ -54,5 +40,19 @@
         <li> ✨ <a href="https://lime-mall-d34.notion.site/862374958a674084a6c5ef74c80ef0af?pvs=4">리액트에서 에러 상위에서 처리하기</a> </li>
         <li> ✨ <a href="https://lime-mall-d34.notion.site/4f6c1ed8d1d04938808add6f0009a2de?pvs=4">사용자 배치 로직 구현하기</a> </li>
         <li> ✨ <a href="https://lime-mall-d34.notion.site/c987e9af0b414550a2bccf6820fbc450?pvs=4">소켓 이벤트알림의 타이밍 제어</a> </li>
+    </ul>
+
+<h2>회의록</h2>
+    <ul>
+        <li> 💬 <a href="https://lime-mall-d34.notion.site/aaf762d96a804c4e8ecb3235a0777ac9?pvs=4">기획 및 개발 회의록</a> </li>
+        <li> 💬 <a href="https://lime-mall-d34.notion.site/ae1285734a63400289bb1d16e28385bf?pvs=4">스프린트 회의록</a> </li>
+    </ul>
+
+
+<h2>멘토링 일지</h2>
+    <ul>
+        <li> 🗣️ <a href="https://lime-mall-d34.notion.site/Week-1-20a62dd09d564315ba12aa52bcbc120a?pvs=4">1주차 팀 멘토링</a> </li>
+        <li> 🗣️ <a href="https://lime-mall-d34.notion.site/Week-3-deaaa2627a154c2aa0b95aa5b769df2d?pvs=4">3주차 팀 멘토링</a> </li>
+        <li> 🗣️ <a href="https://lime-mall-d34.notion.site/Week-5-49c456a3149749f1a610950fb3fe7e37?pvs=4">5주차 팀 멘토링</a> </li>
     </ul>
 <br>
